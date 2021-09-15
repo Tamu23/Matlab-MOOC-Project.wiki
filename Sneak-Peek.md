@@ -1,0 +1,1 @@
+A screen-capture of the app to see how it looks like.
